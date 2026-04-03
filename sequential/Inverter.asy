@@ -1,0 +1,18 @@
+Version 4
+SymbolType BLOCK
+RECTANGLE Normal -48 -40 64 40
+TEXT -14 -22 Left 2 NOT
+TEXT -41 -16 Left 1 A
+TEXT 37 0 Left 1 Ap
+TEXT -41 16 Left 1 Vdd
+WINDOW 39 31 24 Center 1
+SYMATTR SpiceLine W=1
+PIN -48 -16 NONE 8
+PINATTR PinName A
+PINATTR SpiceOrder 1
+PIN -48 16 NONE 8
+PINATTR PinName VDD
+PINATTR SpiceOrder 2
+PIN 64 0 NONE 8
+PINATTR PinName Ap
+PINATTR SpiceOrder 3

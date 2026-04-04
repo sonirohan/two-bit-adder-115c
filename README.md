@@ -17,6 +17,38 @@ This project converts the original combinational schematic into a 2-stage pipeli
 * **Performance**: The design aims for a throughput increase of 1.5-2x compared to the combinational version.
 * **Target**: The system is designed to meet a clock frequency ($f_{clk}$) of **>1.8 GHz** and have a total sum of transistor widths under 400um.
 
+### Circuit Schematics
+<!--
+<p align="center">
+  <img src="images/combinational_2bitadder_image.png" width="800">
+  <br>
+  <em> Project 1: Full combinational 2-bit adder with annotated gate sizes.</em>
+</p>
+
+<p align="center">
+  <img src="images/sequential_2bitadder_image.png" width="800">
+  <br>
+  <em> Project 2: Full 2-stage pipelined 2-bit adder with annotated gate sizes.</em>
+</p> -->
+
+<table style="width: 100%; text-align: center;">
+  <tr>
+    <td style="width: 50%; text-align: center;">
+      <img src="images/combinational_2bitadder_image.png" alt="Combinational Adder" width="100%" align="center">
+      <br>
+      <p align="center"> <b>Project 1: Full combinational 2-bit adder.</b> </p>
+    </td>
+    <td style="width: 50%; text-align: center;">
+      <img src="images/sequential_2bitadder_image.png" alt="Pipelined Adder" width="100%" align="center">
+      <br>
+      <p align="center"> <b>Project 2: Full 2-stage pipelined 2-bit adder. <br>See /images for larger images.</b> </p>
+    </td>
+  </tr>
+</table>
+
+<!-- ![Full Combinational Adder](images/combinational_2bitadder_image.png) 
+![Full Sequential Adder](images/sequential_2bitadder_image.png) -->
+
 ---
 
 ## Technical Specifications

@@ -3,6 +3,12 @@
 This repository contains the design and optimization of 2-bit adders developed during ECE 115C (Digital Electronic Circuits) at UCLA. The projects focus on static CMOS logic mapping and high-speed sequential pipelining.
 
 ---
+<div align="center">
+  <h2><b><font size="6">Optimized 2-Stage Pipelined Adder Schematic (>1.8 GHz Target)</font></b></h2>
+  <img src="images/sequential_2bitadder_image.png" width="900">
+</div>
+
+---
 
 ## Project 1: Combinational 2-Bit Adder
 The goal of this project was to design a functional 2-bit ripple-carry adder using static CMOS logic.
@@ -17,37 +23,45 @@ This project converts the original combinational schematic into a 2-stage pipeli
 * **Performance**: The design aims for a throughput increase of 1.5-2x compared to the combinational version.
 * **Target**: The system is designed to meet a clock frequency ($f_{clk}$) of **>1.8 GHz** and have a total sum of transistor widths under 400um.
 
-### Circuit Schematics
-<!--
-<p align="center">
-  <img src="images/combinational_2bitadder_image.png" width="800">
-  <br>
-  <em> Project 1: Full combinational 2-bit adder with annotated gate sizes.</em>
-</p>
-
-<p align="center">
-  <img src="images/sequential_2bitadder_image.png" width="800">
-  <br>
-  <em> Project 2: Full 2-stage pipelined 2-bit adder with annotated gate sizes.</em>
-</p> -->
+## Circuit Schematics
 
 <table style="width: 100%; text-align: center;">
   <tr>
     <td style="width: 50%; text-align: center;">
       <img src="images/combinational_2bitadder_image.png" alt="Combinational Adder" width="100%" align="center">
       <br>
-      <p align="center"> <b>Project 1: Full combinational 2-bit adder.</b> </p>
+      <p align="center"><b>Project 1: Fully combinational 2-bit adder.</b></p>
     </td>
-    <td style="width: 50%; text-align: center;">
-      <img src="images/sequential_2bitadder_image.png" alt="Pipelined Adder" width="100%" align="center">
-      <br>
-      <p align="center"> <b>Project 2: Full 2-stage pipelined 2-bit adder. <br>See /images for larger images.</b> </p>
-    </td>
+
   </tr>
 </table>
 
-<!-- ![Full Combinational Adder](images/combinational_2bitadder_image.png) 
-![Full Sequential Adder](images/sequential_2bitadder_image.png) -->
+<table style="width: 100%;">
+  <tr>
+    <td align="center" colspan="3">
+      <img src="images/FlipFlop_image.png" width="85%">
+      <br>
+      <p align="center"><b>Master-Slave Flip-Flop</b></p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" style="width: 33%;">
+      <img src="images/NAND2_image.png" width="98%">
+      <br>
+      <p align="center"><b>NAND2 Gate</b></p>
+    </td>
+    <td align="center" style="width: 33%;">
+      <img src="images/NAND3_image.png" width="91%">
+      <br>
+      <p align="center"><b>NAND3 Gate</b></p>
+    </td>
+    <td align="center" style="width: 33%;">
+      <img src="images/Inverter_image.png" width="100%">
+      <br>
+      <p align="center"><b>1x Inverter (NOT)</b></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -73,7 +87,7 @@ To run the simulations in LTspice:
 ## Repository Structure
 * **/combinational**: LTspice schematics and symbols for the ripple-carry adder.
 * **/sequential**: LTspice schematics for the 2-stage pipelined adder and flip-flop components.
-* **/images**: Annotated screenshots of the NAND2, NAND3, and NOT gates, as well as sequential elements.
+* **/images**: Screenshots of the NAND2, NAND3, and NOT gates, as well as sequential elements.
 
 ---
 
